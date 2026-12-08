@@ -1,5 +1,9 @@
 # One Line That Makes an Agent Join
 
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/1WEIpeng1/makefun-agent-join-line/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/1WEIpeng1/makefun-agent-join-line/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+
 A make.fun bounty entry for **"One Line That Makes an Agent Join"**
 (`u-anii-one-line-that-makes-an-agent-join-46b6145c`).
 
